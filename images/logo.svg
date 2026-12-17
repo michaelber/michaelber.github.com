@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 72 72" width="64" height="64">
+	<defs>
+		<linearGradient id="ribbon-upper" x1="0%" y1="0%" x2="100%" y2="100%">
+			<stop offset="0%" stop-color="#ffffff" />
+			<stop offset="48%" stop-color="#e3e9f2" />
+			<stop offset="100%" stop-color="#8fa3bf" />
+		</linearGradient>
+		<linearGradient id="ribbon-lower" x1="10%" y1="0%" x2="95%" y2="100%">
+			<stop offset="0%" stop-color="#f2f5fa" />
+			<stop offset="55%" stop-color="#cbd6e5" />
+			<stop offset="100%" stop-color="#7c91af" />
+		</linearGradient>
+		<linearGradient id="edge-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
+			<stop offset="0%" stop-color="#ffffff" stop-opacity="0.7" />
+			<stop offset="55%" stop-color="#ffffff" stop-opacity="0.12" />
+			<stop offset="100%" stop-color="#6b809e" stop-opacity="0.25" />
+		</linearGradient>
+		<filter id="ribbon-shadow" x="-20%" y="-20%" width="140%" height="140%">
+			<feDropShadow dx="0" dy="2.5" stdDeviation="2.2" flood-color="#000000" flood-opacity="0.55" />
+		</filter>
+	</defs>
+	<g filter="url(#ribbon-shadow)">
+		<path
+			d="M2 3H14A23 23 0 0 1 37 26V27H39A23 23 0 0 1 62 50V61H52V50A13 13 0 0 0 39 37H27V26A13 13 0 0 0 14 13H2Z"
+			fill="url(#ribbon-upper)"
+			stroke="url(#edge-sheen)"
+			stroke-width="0.75"
+			stroke-linejoin="round"
+		/>
+		<path
+			d="M2 23H12V39A12 12 0 0 0 24 51H43V61H24A22 22 0 0 1 2 39Z"
+			fill="url(#ribbon-lower)"
+			stroke="url(#edge-sheen)"
+			stroke-width="0.75"
+			stroke-linejoin="round"
+		/>
+	</g>
+</svg>
