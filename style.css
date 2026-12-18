@@ -181,21 +181,20 @@ body::after {
 	-webkit-user-drag: none;
 }
 
-.identity:hover::after,
-.identity:focus-visible::after {
-	opacity: 1;
-}
+@media (hover: hover) and (pointer: fine) {
+	.identity:hover::after {
+		opacity: 1;
+	}
 
-.identity:hover .identity-monogram,
-.identity:focus-visible .identity-monogram {
-	opacity: 0;
-	transform: scale(0.92);
-}
+	.identity:hover .identity-monogram {
+		opacity: 0;
+		transform: scale(0.92);
+	}
 
-.identity:hover .identity-photo,
-.identity:focus-visible .identity-photo {
-	opacity: 1;
-	transform: scale(1.03);
+	.identity:hover .identity-photo {
+		opacity: 1;
+		transform: scale(1.03);
+	}
 }
 
 .identity:focus-visible {
@@ -209,11 +208,11 @@ body::after {
 	transform: perspective(900px) rotateY(-90deg) scale(0.92);
 }
 
-/* Back face: in-place business card */
+/* Back face: in-place business card (bottom-anchored so taller mobile text expands upward) */
 .business-card {
 	position: absolute;
 	left: 50%;
-	top: 50%;
+	bottom: 0.35rem;
 	width: min(470px, calc(100vw - 2rem));
 	padding: 0.9rem 1.15rem;
 	border-radius: 14px;
@@ -230,7 +229,7 @@ body::after {
 	opacity: 0;
 	visibility: hidden;
 	pointer-events: none;
-	transform: translate(-50%, -50%) perspective(900px) rotateY(90deg) scale(0.94);
+	transform: translateX(-50%) perspective(900px) rotateY(90deg) scale(0.94);
 	transition:
 		opacity 0.34s var(--ease-out),
 		transform 0.42s var(--ease-out),
@@ -241,7 +240,7 @@ body::after {
 	opacity: 1;
 	visibility: visible;
 	pointer-events: auto;
-	transform: translate(-50%, -50%) perspective(900px) rotateY(0deg) scale(1);
+	transform: translateX(-50%) perspective(900px) rotateY(0deg) scale(1);
 	transition:
 		opacity 0.36s var(--ease-out) 0.08s,
 		transform 0.46s var(--ease-out) 0.08s,
